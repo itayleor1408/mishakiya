@@ -93,6 +93,37 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stro
 .gcb .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
 .empty{border:3px dashed var(--line);border-radius:22px;padding:30px 20px;text-align:center;color:var(--mut)}
 .empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+.acct .avw{position:relative;flex:none;display:grid}
+.acct .av.pic,.acct img.av{object-fit:cover;padding:0}
+.acct .av.gw{background:#fff;border:1px solid var(--line)}.acct .av.gw .glogo{width:20px;height:20px}
+.acct.in{padding-inline-end:16px}
+.sd{position:absolute;bottom:-1px;inset-inline-start:-1px;width:12px;height:12px;border-radius:50%;border:2px solid var(--card);background:var(--g)}
+.sd.busy{background:var(--y);animation:pulse 1s infinite}.sd.off{background:#9aa5ab}
+@keyframes pulse{50%{opacity:.35}}
+.av.spin{background:none!important;border:3px solid var(--line);border-top-color:var(--b);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lgn{text-align:center;max-width:400px;margin-inline:auto}
+.lgn-top h3{margin:6px 0 4px;font-size:26px}.lgn-top p{margin:0;color:var(--mut);font-size:16px}
+.lgn-logo{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:20px;background:var(--b);font-size:34px;box-shadow:0 5px 0 var(--bd)}
+.lgn-ben{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px;text-align:right}
+.lgn-ben li{display:flex;gap:12px;align-items:center;background:var(--bg);border-radius:14px;padding:10px 12px}
+.lgn-ben li>span{font-size:24px;flex:none}.lgn-ben b{display:block;font-size:15.5px}.lgn-ben small{color:var(--mut);font-size:13.5px}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;border-radius:14px;border:2px solid var(--line);background:#fff;color:#1f1f1f;font:inherit;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 4px 0 var(--line);transition:transform .1s,box-shadow .1s}
+.gbtn:hover{border-color:#c7d0d6}.gbtn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.gbtn .glogo{width:24px;height:24px;flex:none}.gbtn.wait{opacity:.75;cursor:progress}.gbtn.wait .glogo{animation:spin 1s linear infinite}
+.gbtn:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.lgn-note{margin:12px 0 0;font-size:14px;color:var(--mut)}
+.lgn-skip{margin-top:12px;background:none;border:0;color:var(--mut);font:inherit;font-weight:700;font-size:15px;cursor:pointer;padding:8px 14px;border-radius:10px}.lgn-skip:hover{background:var(--bg);color:var(--ink)}
+.acm-top{display:flex;gap:14px;align-items:center}
+.acm-av{width:60px;height:60px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--g);color:#fff;font-size:26px;font-weight:800;object-fit:cover}
+.acm-top h3{margin:0}.acm-mail{direction:ltr;display:block;text-align:right;color:var(--mut);font-size:14px}
+.acm-st{display:flex;align-items:center;gap:10px;margin:16px 0 12px;padding:10px 14px;border-radius:12px;font-weight:700;background:color-mix(in srgb,var(--g) 12%,var(--card))}
+.acm-st.busy{background:color-mix(in srgb,var(--y) 16%,var(--card))}.acm-st.off{background:var(--bg)}
+.acm-st .sd{position:static;border:0;flex:none}
+.acm-n{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.acm-n div{background:var(--bg);border-radius:12px;padding:10px 4px;text-align:center}.acm-n b{display:block;font-size:22px}.acm-n span{font-size:12.5px;color:var(--mut)}
+.acm-act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.acm-act .btn{width:100%}
+@media(max-width:420px){.acm-n{grid-template-columns:repeat(2,1fr)}}
 .loginbar{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--card);border:2px solid var(--g);border-radius:20px;padding:16px 18px;box-shadow:0 4px 0 color-mix(in srgb,var(--g) 40%,var(--line))}
 .loginbar>div{flex:1 1 280px;display:flex;flex-direction:column;gap:2px}.loginbar b{font-size:18px}.loginbar span{color:var(--mut)}
 .linkbox{display:flex;gap:16px;flex-wrap:wrap;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:14px;margin-top:10px}
@@ -109,7 +140,7 @@ td.n{font-variant-numeric:tabular-nums}
 tr:last-child td{border-bottom:0}
 .stars-s{color:#e0a800;letter-spacing:2px}
 </style>
-<section class="sec" id="loginsec" hidden style="padding-bottom:0"><div class="wrap"><div class="loginbar"><div><b>המשחקים נשמרים רק במחשב הזה</b><span>התחברו עם Google, והמשחקים, התלמידים וההתקדמות יישמרו בענן ויחכו לכם בכל מחשב.</span></div><button class="btn g" data-login>התחברות עם Google</button></div></div></section>
+<section class="sec" id="loginsec" hidden style="padding-bottom:0"><div class="wrap"><div class="loginbar"><div><b>המשחקים נשמרים רק במחשב הזה</b><span>התחברו עם Google, והמשחקים, התלמידים וההתקדמות יישמרו בענן ויחכו לכם בכל מחשב.</span></div><button class="gbtn" style="width:auto;padding-inline:20px" data-login><svg class="glogo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>המשך עם Google</span></button></div></div></section>
 <section class="sec"><div class="wrap">
   <div class="sech"><h2>המשחקים שלי</h2><input class="search" id="q" type="search" placeholder="חיפוש משחק" aria-label="חיפוש משחק"></div>
   <div class="fold" id="fold"></div>
@@ -867,6 +898,7 @@ function cloudFail(){if(!warned){warned=true;toast('השמירה בחשבון נ
 function dbPut(g){
  if(!DB||!PRIV)return;const P=PRIV,doc=cleanDoc(g);
  if(JSON.stringify(doc).length>950000){if(!bigWarn){bigWarn=true;toast('המשחק גדול מדי לשמירה בענן. מחקו כמה תמונות')}return}
+ if(AUTH&&navigator.onLine!==false){setSync('busy');clearTimeout(window.__st);window.__st=setTimeout(()=>setSync(navigator.onLine===false?'off':'ok'),900)}
  Promise.resolve().then(()=>DB.doc(P+'/'+g.id).set(doc)).then(()=>{const c=games.get(g.id);if(c&&c.updated===g.updated){c._sp=P;L.put('g',c)}}).catch(cloudFail);
  if(AUTH&&g.pub&&g.kind!=='template')Promise.resolve().then(()=>DB.doc('pub/'+g.id).set({...doc,uid:AUTH.uid})).catch(()=>{});
 }
@@ -877,7 +909,7 @@ function metaPut(){META.updated=Date.now();L.put('meta',META);if(DB&&PRIV)Promis
 function logPut(l){if(!DB||!PRIV)return;const P=PRIV;Promise.resolve().then(()=>DB.doc(P+'/lists/logs/'+l.id).set(cleanDoc(l))).then(()=>{l._sp=P;L.put('log',l)}).catch(()=>{})}
 function addLog(l){logs.set(l.id,l);L.put('log',l);logPut(l)}
 async function syncAll(db){
- DB=db;renderAcct();
+ DB=db;setSync(navigator.onLine===false?'off':'busy');
  if(!PRIV){if(view==='home')renderHome();return}
  try{localStorage.setItem('mk_path',PRIV)}catch(e){}
  for(const [id,g] of [...games])if(g._sp&&g._sp!==PRIV)games.delete(id);
@@ -892,20 +924,38 @@ async function syncAll(db){
  try{const m=await race(db.doc(PRIV+'/lists/meta/main').get());if(m.exists){const r=clone(m.data());if((r.updated||0)>(META.updated||0)){META={...META,...r,id:'main'};L.put('meta',META)}else if((META.updated||0)>(r.updated||0))metaPut()}else if(META.updated)metaPut()}catch(e){}
  await syncMedia(db);
  try{const s=await race(db.collection(PRIV+'/lists/logs').get());const ids=new Set();(s.docs||[]).forEach(d=>{const r=clone(d.data());if(r&&r.id){ids.add(r.id);if(!logs.has(r.id)){r._sp=PRIV;logs.set(r.id,r);L.put('log',r)}}});for(const l of logs.values())if(!ids.has(l.id)&&!l._sp)logPut(l)}catch(e){}
+ setSync(navigator.onLine===false?'off':'ok');
  if(view==='home')renderHome();
 }
-async function login(){
+async function login(fromModal){
  const F=window.FBX;if(!F)return toast('ההתחברות עדיין נטענת. נסו שוב בעוד רגע');
- try{await F.login()}catch(e){const c=String(e&&e.code||'');if(c.includes('popup-blocked'))toast('הדפדפן חסם את חלון ההתחברות. אפשרו חלונות קופצים ונסו שוב');else if(!c.includes('cancelled')&&!c.includes('closed'))toast('ההתחברות לא הצליחה. נסו שוב')}
+ if(LOGGING)return;LOGGING=true;
+ const b=$('#modal .gbtn');if(b){b.disabled=true;b.classList.add('wait');b.querySelector('span').textContent='פותח את חלון Google…'}
+ renderAcct();
+ try{await F.login();closeM()}
+ catch(e){const c=String(e&&e.code||'');
+  if(c.includes('popup-blocked')||c.includes('operation-not-supported')){toast('ממשיכים להתחברות בעמוד של Google…');try{await F.loginRedirect()}catch(x){toast('ההתחברות לא הצליחה. נסו שוב')}}
+  else if(c.includes('network'))toast('אין חיבור לאינטרנט. נסו שוב כשהחיבור יחזור');
+  else if(!c.includes('cancelled')&&!c.includes('closed'))toast('ההתחברות לא הצליחה. נסו שוב');
+  if(b){b.disabled=false;b.classList.remove('wait');b.querySelector('span').textContent='המשך עם Google'}}
+ LOGGING=false;renderAcct();
 }
-async function logout(){
- const F=window.FBX;
+async function clearLocal(){
  for(const g of await L.all('g'))if(g._sp)L.del('g',g.id);
  for(const l of await L.all('log'))L.del('log',l.id);
  L.del('meta','main');
  try{localStorage.removeItem('mk_path')}catch(e){}
+}
+async function logout(){
+ const F=window.FBX;await clearLocal();
  try{F&&await F.logout()}catch(e){}
- setTimeout(()=>location.reload(),300);
+ try{sessionStorage.setItem('mk_bye',firstName())}catch(e){}
+ setTimeout(()=>location.reload(),250);
+}
+async function switchAcct(){
+ const F=window.FBX;await clearLocal();try{F&&await F.logout()}catch(e){}
+ try{sessionStorage.setItem('mk_switch','1')}catch(e){}
+ location.reload();
 }
 /* ---------- small ui ---------- */
 let tt;
@@ -953,22 +1003,54 @@ async function procImg(file,mx){
 const nameOf=f=>f.name.replace(/\.[^.]+$/,'').replace(/[_-]+/g,' ').replace(/^(img|image|dsc|photo|screenshot|whatsapp.*)\s*\d*$/i,'').trim().slice(0,40);
 
 /* ---------- account & settings ---------- */
+const GLOGO='<svg class="glogo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+let SYNC='idle',SYNCT=0,LOGGING=false;
+const avHTML=(cls='av')=>{const nm=(ME&&ME.name)||'';return ME&&ME.photo?`<img class="${cls} pic" src="${esc(ME.photo)}" alt="" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'${cls}',textContent:'${esc((nm.trim()[0]||'✓').replace(/'/g,''))}'}))">`:`<span class="${cls}">${esc(nm.trim()[0]||'✓')}</span>`};
+const firstName=()=>((ME&&ME.name)||'').trim().split(/\s+/)[0]||'';
+function ago(t){if(!t)return'';const s=(Date.now()-t)/1000;if(s<45)return'עכשיו';if(s<3600)return`לפני ${Math.round(s/60)} דק׳`;if(s<86400)return`לפני ${Math.round(s/3600)} שע׳`;return new Date(t).toLocaleDateString('he-IL')}
+function setSync(st){SYNC=st;if(st==='ok')SYNCT=Date.now();renderAcct()}
 function renderAcct(){
  const a=$('#acct');if(!a)return;
- if(AUTH){const nm=(ME&&ME.name)||'החשבון שלי';a.className='acct';a.innerHTML=`<span class="av">${esc(nm.trim()[0]||'✓')}</span><span>${esc(nm)}</span>`}
- else if(ACST==='checking'){a.className='acct';a.innerHTML='<span class="av" style="background:var(--line);color:var(--ink)">…</span><span>מתחבר…</span>'}
- else{a.className='acct loc';a.innerHTML='<span class="av">G</span><span>התחברות</span>'}
+ if(AUTH){const dot=SYNC==='busy'?'<i class="sd busy" title="שומר…"></i>':SYNC==='off'?'<i class="sd off" title="אין חיבור, נשמר במחשב ויעלה לענן כשהחיבור יחזור"></i>':'<i class="sd ok" title="הכול שמור בענן"></i>';
+  a.className='acct in';a.innerHTML=`<span class="avw">${avHTML()}${dot}</span><span>${esc(firstName()||'החשבון שלי')}</span>`;a.setAttribute('aria-label','החשבון שלי: '+((ME&&ME.name)||''))}
+ else if(ACST==='checking'||LOGGING){a.className='acct';a.innerHTML='<span class="av spin"></span><span>מתחבר…</span>'}
+ else{a.className='acct loc';a.innerHTML=`<span class="av gw">${GLOGO}</span><span>התחברות</span>`;a.setAttribute('aria-label','התחברות עם Google')}
  const ls=$('#loginsec');if(ls)ls.hidden=!!AUTH||ACST==='checking'||!window.FB_CONFIG||!window.FB_CONFIG.apiKey;
+ if(ACST==='local'&&!AUTH)maybeWelcome();
 }
-$('#acct').onclick=()=>{
- if(!AUTH)return modal(`<h3>התחברות</h3><p>מתחברים עם חשבון Google (Gmail). המשחקים, רשימת התלמידים וההתקדמות נשמרים בענן, רק אתם רואים אותם, והם מחכים לכם בכל מחשב.</p><p class="hint">משחקים שכבר יצרתם במחשב הזה יעברו לחשבון אחרי ההתחברות.</p><div class="row"><button class="btn g" data-li>התחברות עם Google</button><button class="btn w" data-close>לא עכשיו</button></div>`,e=>{if(e.target.closest('[data-li]')){closeM();login()}});
- modal(`<h3>${esc((ME&&ME.name)||'החשבון שלי')}</h3><p class="hint" style="direction:ltr;text-align:right">${esc(AUTH.email||'')}</p><p>כל מה שיוצרים נשמר בענן אוטומטית. אפשר גם לגבות לקובץ.</p><div class="row"><button class="btn w" data-bk>גיבוי לקובץ</button><button class="btn w" data-im>ייבוא מקובץ</button><button class="btn r" data-lo>התנתקות</button></div><p class="hint" style="margin-top:12px">במחשב משותף בבית הספר כדאי להתנתק בסוף. ההתנתקות מוחקת את העותק מהמחשב הזה, והכול נשאר בענן.</p>`,e=>{
+function gbtn(label='המשך עם Google'){return`<button class="gbtn" data-li>${GLOGO}<span>${label}</span></button>`}
+function loginModal(){
+ const n=games.size?[...games.values()].filter(g=>!g.builtin&&g.kind!=='template').length:0;
+ modal(`<div class="lgn"><div class="lgn-top"><span class="lgn-logo">🧩</span><h3>התחברות למשחקייה</h3><p>חשבון אחד, כל המשחקים שלך, בכל מחשב ובכל טאבלט.</p></div>
+ <ul class="lgn-ben"><li><span>☁️</span><div><b>נשמר בענן אוטומטית</b><small>בלי כפתור שמירה ובלי לאבד עבודה</small></div></li><li><span>💻</span><div><b>מחכה לך בכל מכשיר</b><small>מתחילים בבית, ממשיכים בכיתה</small></div></li><li><span>🔗</span><div><b>קישור לתלמידים</b><small>שולחים בווטסאפ או סורקים מהלוח</small></div></li><li><span>🔒</span><div><b>פרטי</b><small>רק את/ה רואה את המשחקים שלך</small></div></li></ul>
+ ${gbtn()}${n?`<p class="lgn-note">${n===1?'המשחק':'ה־'+n+' משחקים'} שכבר יצרת במחשב הזה ${n===1?'יעבור':'יעברו'} לחשבון.</p>`:''}
+ <button class="lgn-skip" data-close>לא עכשיו</button></div>`,e=>{if(e.target.closest('[data-li]'))login(true)});
+}
+function maybeWelcome(){
+ if(welcomeShown||KIOSK||/#play-/.test(location.hash)||!window.FBX)return;welcomeShown=true;
+ let seen=false;try{seen=!!localStorage.getItem('mk_welcome')}catch(e){}
+ if(seen||!$('#modal').hidden)return;
+ try{localStorage.setItem('mk_welcome','1')}catch(e){}
+ setTimeout(()=>{if(!AUTH&&$('#modal').hidden&&view==='home')loginModal()},700);
+}
+let welcomeShown=false;
+function acctModal(){
+ const mine=[...games.values()].filter(g=>!g.builtin&&g.kind!=='template'),tp=[...games.values()].filter(g=>!g.builtin&&g.kind==='template'),imgs=Object.keys(MEDIA||{}).length;
+ const st=SYNC==='busy'?['busy','שומר עכשיו…']:SYNC==='off'?['off','אין חיבור לאינטרנט. הכול נשמר במחשב ויעלה לענן כשהחיבור יחזור']:['ok','הכול שמור בענן'+(SYNCT?' · '+ago(SYNCT):'')];
+ modal(`<div class="acm"><div class="acm-top">${avHTML('acm-av')}<div><h3>${esc((ME&&ME.name)||'החשבון שלי')}</h3><span class="acm-mail">${esc(AUTH.email||'')}</span></div></div>
+ <div class="acm-st ${st[0]}"><i class="sd ${st[0]}"></i>${esc(st[1])}</div>
+ <div class="acm-n"><div><b>${mine.length}</b><span>משחקים</span></div><div><b>${tp.length}</b><span>תבניות שלי</span></div><div><b>${imgs}</b><span>תמונות שלי</span></div><div><b>${(META.students||[]).length}</b><span>תלמידים</span></div></div>
+ <div class="acm-act"><button class="btn w" data-bk>⬇️ גיבוי לקובץ</button><button class="btn w" data-im>⬆️ שחזור מקובץ</button></div>
+ <div class="acm-act"><button class="btn w" data-sw>🔄 החלפת חשבון</button><button class="btn r" data-lo>התנתקות</button></div>
+ <p class="hint" style="margin:10px 0 0">במחשב משותף בבית הספר כדאי להתנתק בסוף היום. שום דבר לא נמחק, הכול נשאר בענן.</p></div>`,e=>{
   if(e.target.closest('[data-bk]')){closeM();backup()}
   if(e.target.closest('[data-im]')){closeM();importModal()}
-  if(e.target.closest('[data-lo]')){closeM();logout()}
+  if(e.target.closest('[data-sw]')){closeM();switchAcct()}
+  if(e.target.closest('[data-lo]'))ask('להתנתק מהחשבון?','התנתקות',logout,true);
  });
-};
-document.addEventListener('click',e=>{if(e.target.closest('[data-login]'))login()});
+}
+$('#acct').onclick=()=>AUTH?acctModal():ACST==='checking'?null:loginModal();
+document.addEventListener('click',e=>{if(e.target.closest('[data-login]'))loginModal()});
 function settingsModal(){
  const d=META.defaults||{};
  const ch=(k,opts)=>`<div class="chips">${opts.map(([v,l])=>`<button class="chip ${String(d[k]??DEF[k])===String(v)?'on':''}" data-def="${k}" data-v="${v}">${esc(l)}</button>`).join('')}</div>`;
@@ -2521,9 +2603,14 @@ async function start(hot){
  route();
  renderAcct();
  const boot=()=>{const F=window.FBX;if(!F){ACST='local';return renderAcct()}F.onUser(u=>{
-  if(u){AUTH=u;PRIV='data/users/'+u.uid;ME={name:u.displayName||u.email||''};ACST='signed';syncAll(F.db)}
+  if(u){const fresh=!AUTH&&ACST!=='checking';AUTH=u;PRIV='data/users/'+u.uid;ME={name:u.displayName||u.email||'',photo:u.photoURL||''};ACST='signed';syncAll(F.db);if(fresh||LOGGING)setTimeout(()=>toast(`שלום ${firstName()}! 👋 מעכשיו הכול נשמר בענן`),400)}
   else{AUTH=null;PRIV=null;DB=F.db;ACST='local';renderAcct();if(view==='home')renderHome()}
- })};
+ });
+ F.redirectResult&&F.redirectResult().catch(e=>{const c=String(e&&e.code||'');if(!c.includes('cancelled'))toast('ההתחברות לא הצליחה. נסו שוב')});
+ try{const b=sessionStorage.getItem('mk_bye');if(b!==null){sessionStorage.removeItem('mk_bye');welcomeShown=true;setTimeout(()=>toast(b?`להתראות ${b}! הכול שמור בענן`:'התנתקת. הכול שמור בענן'),300)}
+  if(sessionStorage.getItem('mk_switch')){sessionStorage.removeItem('mk_switch');welcomeShown=true;setTimeout(()=>{if(!AUTH)loginModal()},500)}}catch(e){}
+ window.addEventListener('offline',()=>AUTH&&setSync('off'));window.addEventListener('online',()=>{if(AUTH&&DB)syncAll(DB)});
+ };
  if(window.FBX)boot();else{window.addEventListener('fbready',boot,{once:true});setTimeout(()=>{if(!window.FBX){ACST='local';renderAcct()}},6000)}
 }
 try{window.claude?.hot?.snapshot?.(()=>({v:view,id:E?E.id:null}))}catch(e){}
@@ -2533,7 +2620,7 @@ if(H&&H.ready)H.ready(start);else start((H&&H.data)||{});
 </script>
 <script type="module" id="fbmod">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
-import {getAuth,onAuthStateChanged,GoogleAuthProvider,signInWithPopup,signOut} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+import {getAuth,onAuthStateChanged,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,signOut,browserLocalPersistence,setPersistence} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {initializeFirestore,persistentLocalCache,doc,collection,getDoc,getDocs,setDoc,deleteDoc} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 const cfg=window.FB_CONFIG;
 if(cfg&&cfg.apiKey){
@@ -2543,7 +2630,9 @@ if(cfg&&cfg.apiKey){
   doc:p=>({set:o=>setDoc(doc(db,p),o),get:async()=>{const s=await getDoc(doc(db,p));return{exists:s.exists(),data:()=>s.data()}},delete:()=>deleteDoc(doc(db,p))}),
   collection:p=>({get:async()=>{const s=await getDocs(collection(db,p));return{docs:s.docs.map(d=>({data:()=>d.data()})),metadata:s.metadata}}})
  };
- window.FBX={db:A,login:()=>{const pr=new GoogleAuthProvider();pr.setCustomParameters({prompt:'select_account'});return signInWithPopup(auth,pr)},logout:()=>signOut(auth),onUser:cb=>onAuthStateChanged(auth,cb)};
+ auth.languageCode='he';try{setPersistence(auth,browserLocalPersistence)}catch(e){}
+ const prov=()=>{const pr=new GoogleAuthProvider();pr.setCustomParameters({prompt:'select_account'});return pr};
+ window.FBX={db:A,login:()=>signInWithPopup(auth,prov()),loginRedirect:()=>signInWithRedirect(auth,prov()),redirectResult:()=>getRedirectResult(auth),logout:()=>signOut(auth),onUser:cb=>onAuthStateChanged(auth,cb)};
  window.dispatchEvent(new Event('fbready'));
 }
 </script>
