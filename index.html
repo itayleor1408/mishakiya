@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>משחקייה</title>
-<meta name="description" content="משחקייה: בונים משחקים לכיתה בכמה דקות. זיכרון, מיון, התאמה, בחירה, בניית מילה, קניות בשקלים, שעון, פאזל ועוד.">
+<title>גשר רונה רמון</title>
+<meta name="description" content="גשר רונה רמון: בונים משחקים לכיתה בכמה דקות. זיכרון, מיון, התאמה, בחירה, בניית מילה, קניות בשקלים, שעון, פאזל ועוד.">
 <script id="fbcfg">window.FB_CONFIG={apiKey:"AIzaSyC3Uc3L-Xc7wSPyoiwThrgRJ7mAw42jO1A",authDomain:"mishakiya-39ed8.firebaseapp.com",projectId:"mishakiya-39ed8",appId:"1:611227716610:web:83ca2c3c553a5525bc2b1b"};</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Noto+Sans+Hebrew:wght@500;700;800&family=Varela+Round&family=Secular+One&display=swap" rel="stylesheet">
@@ -38,6 +38,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stro
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--ink);text-decoration:none}
 .logo svg{width:38px;height:38px}
 .top .sp{flex:1}
+.brsub{font-size:.62em;font-weight:700;opacity:.65;margin-inline-start:6px}
 .acct{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:99px;padding:4px 14px 4px 4px;font-weight:700;font-size:14px;background:var(--card);min-height:44px;cursor:pointer;max-width:240px}
 .acct .av{width:32px;height:32px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
 .acct.loc .av{background:var(--o)}
@@ -55,7 +56,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stro
 .ty span{display:block;padding:0 12px 12px;font-size:13.5px;color:#5f6b73;line-height:1.35}
 </style>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#" id="home-link"><svg viewBox="0 0 40 40"><rect x="4" y="9" width="22" height="26" rx="5" fill="#ff9600" transform="rotate(-10 15 22)"/><rect x="14" y="5" width="22" height="26" rx="5" fill="#1cb0f6"/><circle cx="25" cy="18" r="5" fill="#fff"/></svg>משחקייה</a>
+  <a class="logo" href="#" id="home-link"><svg viewBox="0 0 40 40"><rect x="4" y="9" width="22" height="26" rx="5" fill="#ff9600" transform="rotate(-10 15 22)"/><rect x="14" y="5" width="22" height="26" rx="5" fill="#1cb0f6"/><circle cx="25" cy="18" r="5" fill="#fff"/></svg>גשר<small class="brsub">רונה רמון</small></a>
   <span class="sp"></span>
   <button class="acct loc" id="acct"><span class="av">?</span><span>שמירה בדפדפן</span></button>
   <button class="btn w sm" id="b-media" title="התמונות שלי">🖼️ התמונות שלי</button>
@@ -64,7 +65,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stro
 
 <main id="home">
 <section class="hero"><div class="wrap">
-  <h1>משחקייה</h1>
+  <h1>גשר רונה רמון</h1>
   <p>בונים משחק לשיעור: בוחרים סוג, מעלים תמונות או כותבים מילים, ומשחקים על כל המסך.</p>
   <div class="heroact"><button class="quickb" id="b-quick"><span>⚡</span><b>משחק מהיר</b><small>3 לחיצות ומשחקים, בלי להגדיר כלום</small></button><div class="recent" id="recent"></div></div>
   <h2 class="hh">או בונים משחק משלכם:</h2>
@@ -1021,7 +1022,7 @@ function renderAcct(){
 function gbtn(label='המשך עם Google'){return`<button class="gbtn" data-li>${GLOGO}<span>${label}</span></button>`}
 function loginModal(){
  const n=games.size?[...games.values()].filter(g=>!g.builtin&&g.kind!=='template').length:0;
- modal(`<div class="lgn"><div class="lgn-top"><span class="lgn-logo">🧩</span><h3>התחברות למשחקייה</h3><p>חשבון אחד, כל המשחקים שלך, בכל מחשב ובכל טאבלט.</p></div>
+ modal(`<div class="lgn"><div class="lgn-top"><span class="lgn-logo">🌉</span><h3>התחברות לגשר רונה רמון</h3><p>חשבון אחד, כל המשחקים שלך, בכל מחשב ובכל טאבלט.</p></div>
  <ul class="lgn-ben"><li><span>☁️</span><div><b>נשמר בענן אוטומטית</b><small>בלי כפתור שמירה ובלי לאבד עבודה</small></div></li><li><span>💻</span><div><b>מחכה לך בכל מכשיר</b><small>מתחילים בבית, ממשיכים בכיתה</small></div></li><li><span>🔗</span><div><b>קישור לתלמידים</b><small>שולחים בווטסאפ או סורקים מהלוח</small></div></li><li><span>🔒</span><div><b>פרטי</b><small>רק את/ה רואה את המשחקים שלך</small></div></li></ul>
  ${gbtn()}${n?`<p class="lgn-note">${n===1?'המשחק':'ה־'+n+' משחקים'} שכבר יצרת במחשב הזה ${n===1?'יעבור':'יעברו'} לחשבון.</p>`:''}
  <button class="lgn-skip" data-close>לא עכשיו</button></div>`,e=>{if(e.target.closest('[data-li]'))login(true)});
@@ -1206,7 +1207,7 @@ async function inlineImgs(g){
 }
 const fname=n=>(n||'משחק').replace(/[^\p{L}\p{N} _-]/gu,'').trim()||'משחק';
 async function exportGames(list,name){toast('מכין קובץ…');const data=JSON.stringify({app:'mishakiya',v:2,games:await Promise.all(list.map(inlineImgs))});saveFile(fname(name)+'.json',data)}
-function backup(){const l=[...games.values()];if(!l.length)return toast('אין עדיין מה לגבות');exportGames(l,'משחקייה גיבוי')}
+function backup(){const l=[...games.values()];if(!l.length)return toast('אין עדיין מה לגבות');exportGames(l,'גשר גיבוי')}
 async function exportPlayer(g){
  toast('מכין קובץ…');
  const gi=await inlineImgs(g);gi.lockExit=false;
@@ -1222,7 +1223,7 @@ async function importText(txt){
   persist(g);n++}
  renderHome();toast(n?`יובאו ${n} משחקים`:'לא נמצאו משחקים בקובץ');
 }
-function importModal(){modal(`<h3>ייבוא משחקים</h3><p class="hint">בחרו קובץ גיבוי של המשחקייה (‎.json), או הדביקו את התוכן שלו.</p><div class="row" style="margin:0 0 10px"><button class="btn g" data-file>בחירת קובץ</button></div><textarea class="inp" id="impt" rows="4" placeholder="או הדביקו כאן"></textarea><div class="row"><button class="btn" data-paste>ייבוא מהטקסט</button><button class="btn w" data-close>ביטול</button></div>`,e=>{
+function importModal(){modal(`<h3>ייבוא משחקים</h3><p class="hint">בחרו קובץ גיבוי של גשר (‎.json), או הדביקו את התוכן שלו.</p><div class="row" style="margin:0 0 10px"><button class="btn g" data-file>בחירת קובץ</button></div><textarea class="inp" id="impt" rows="4" placeholder="או הדביקו כאן"></textarea><div class="row"><button class="btn" data-paste>ייבוא מהטקסט</button><button class="btn w" data-close>ביטול</button></div>`,e=>{
  if(e.target.closest('[data-file]'))$('#fjson').click();
  if(e.target.closest('[data-paste]')){const v=$('#impt').value;closeM();importText(v)}
 })}
